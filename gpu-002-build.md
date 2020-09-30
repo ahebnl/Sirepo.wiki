@@ -25,7 +25,7 @@ cd /root/src/radiasoft/sirepo
 pull
 systemctl stop sirepo_job_supervisor
 systemctl stop sirepo
-bash build-nsls2.sh
+bash /root/src/radiasoft/sirepo/etc/build-nsls2.sh
 systemctl restart sirepo_job_supervisor
 systemctl restart sirepo
 ````
