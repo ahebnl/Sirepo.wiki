@@ -42,3 +42,8 @@ then run `cat /VERSION.txt`
 
     heads/ab-master-0-g4fd8b88-dirty
     Fri Sep 11 13:09:01 EDT 2020
+
+## 6, to see full log from systemctl status service
+```
+journalctl -u sirepo
+```
